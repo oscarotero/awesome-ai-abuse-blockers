@@ -14,3 +14,4 @@
 - iocaine - The deadliest poison known to AI: https://iocaine.madhouse-project.org/
 - ai.robots.txt: https://github.com/ai-robots-txt/ai.robots.txt
 - ShieldFont - A typeface that protects written content by poisoning unauthorized AI training datasets. https://shieldfont.org/
+- pissoffAI - Blocks AI training crawlers and feeds rule-breakers a decoy, as a proxy, WordPress plugin or Cloudflare Worker: https://pissoffai.com
